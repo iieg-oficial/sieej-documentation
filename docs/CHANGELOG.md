@@ -10,6 +10,11 @@ adhiere a [Semantic Versioning](https://semver.org/lang/es/). La versión vive e
 ### Cambiado
 
 - Imágenes base a Python 3.15 y Node 26.
+- Astro 5 → 7 y `@astrojs/node` 9 → 11. `compressHTML: true` conserva el espaciado previo; se quita la meta `generator`.
+
+### Corregido
+
+- Catorce vulnerabilidades altas y una crítica en `web/` que marcaba Trivy (astro, @astrojs/node, sharp, vite, devalue, js-yaml, svgo, source-map-js).
 
 ## [0.2.0] - 2026-10-02
 

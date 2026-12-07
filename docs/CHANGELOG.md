@@ -5,6 +5,16 @@ Todos los cambios notables en este proyecto se documentan en este archivo.
 El formato está basado en [Keep a Changelog](https://keepachangelog.com/es-ES/1.0.0/) y el proyecto
 adhiere a [Semantic Versioning](https://semver.org/lang/es/). La versión vive en `web/package.json`.
 
+## [0.2.1] - 2026-12-14
+
+### Cambiado
+
+- Astro 5 → 7 y `@astrojs/node` 9 → 11. `compressHTML: true` conserva el espaciado previo; se quita la meta `generator`.
+
+### Corregido
+
+- Catorce vulnerabilidades altas y una crítica en `web/` que marcaba Trivy (astro, @astrojs/node, sharp, vite, devalue, js-yaml, svgo, source-map-js). El sitio corre en modo servidor, así que el CRITICAL de astro aplicaba en producción.
+
 ## [0.2.0] - 2026-10-02
 
 ### Agregado
